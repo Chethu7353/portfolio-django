@@ -101,7 +101,6 @@ Copy the example environment file:
 ```powershell
 Copy-Item .env.example .env
 ```
-
 **macOS / Linux:**
 
 ```bash
