@@ -40,7 +40,7 @@ The application is powered by Django and uses server-rendered HTML templates wit
 | Static files | WhiteNoise |
 | Configuration | Environment variables, python-dotenv |
 | Deployment | Render-compatible configuration |
-
+    
 ## Project Structure
 
 ```text
